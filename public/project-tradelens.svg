@@ -1,0 +1,23 @@
+<svg width="1200" height="760" viewBox="0 0 1200 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="760" fill="#071116"/>
+  <rect x="70" y="70" width="1060" height="620" rx="18" fill="#0A151C" stroke="#233540"/>
+  <rect x="108" y="110" width="300" height="42" rx="21" fill="#86C5D8" fill-opacity="0.14"/>
+  <text x="144" y="138" fill="#A9D5E1" font-family="Arial, sans-serif" font-size="24" letter-spacing="2">TRADELENS</text>
+  <rect x="108" y="194" width="298" height="170" rx="16" fill="#0E1B23"/>
+  <rect x="436" y="194" width="300" height="170" rx="16" fill="#0E1B23"/>
+  <rect x="764" y="194" width="328" height="170" rx="16" fill="#0E1B23"/>
+  <text x="138" y="244" fill="#99AAB2" font-family="Arial, sans-serif" font-size="22">signal</text>
+  <text x="138" y="308" fill="#EEF4F6" font-family="Arial, sans-serif" font-size="60">BUY</text>
+  <text x="466" y="244" fill="#99AAB2" font-family="Arial, sans-serif" font-size="22">positions</text>
+  <text x="466" y="308" fill="#EEF4F6" font-family="Arial, sans-serif" font-size="60">12</text>
+  <text x="794" y="244" fill="#99AAB2" font-family="Arial, sans-serif" font-size="22">portfolio delta</text>
+  <text x="794" y="308" fill="#C7AB79" font-family="Arial, sans-serif" font-size="60">+8.4%</text>
+  <path d="M122 580C170 556.667 221.333 532 276 506C330.667 480 388 490 448 536C508 582 563.333 595.333 614 576C664.667 556.667 707.333 505.333 742 422C776.667 338.667 823.333 295.333 882 292C940.667 288.667 1013.33 322.667 1100 394" stroke="#86C5D8" stroke-width="5"/>
+  <path d="M122 610C180.667 600.667 236 577.333 288 540C340 502.667 398 480.667 462 474C526 467.333 583.333 486.667 634 532C684.667 577.333 739.333 594 798 582C856.667 570 957.333 519.333 1100 430" stroke="#C7AB79" stroke-width="4"/>
+  <g opacity="0.12">
+    <path d="M122 630H1098" stroke="white"/>
+    <path d="M122 550H1098" stroke="white"/>
+    <path d="M122 470H1098" stroke="white"/>
+    <path d="M122 390H1098" stroke="white"/>
+  </g>
+</svg>

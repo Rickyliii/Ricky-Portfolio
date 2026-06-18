@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Finance analyst reading market news on a tablet">
+  <defs>
+    <radialGradient id="g1" cx="70%" cy="35%" r="55%">
+      <stop offset="0" stop-color="#6f8f3d" stop-opacity=".42"/>
+      <stop offset=".42" stop-color="#12140f" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#050608"/>
+    </radialGradient>
+    <linearGradient id="tablet" x1="0" x2="1">
+      <stop offset="0" stop-color="#141820"/>
+      <stop offset="1" stop-color="#05070a"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#g1)"/>
+  <path d="M0 0h1600v900H0z" fill="#030405" opacity=".38"/>
+  <g opacity=".18" stroke="#fff" stroke-width="1">
+    <path d="M110 0v900M310 0v900M510 0v900M710 0v900M910 0v900M1110 0v900M1310 0v900M1510 0v900"/>
+    <path d="M0 100h1600M0 260h1600M0 420h1600M0 580h1600M0 740h1600"/>
+  </g>
+  <g transform="translate(930 110)">
+    <ellipse cx="205" cy="655" rx="250" ry="50" fill="#000" opacity=".35"/>
+    <path d="M120 185c18-88 95-145 178-136 91 10 151 84 139 176-8 64-45 111-93 135l-5 87H206l-4-78c-66-23-96-89-82-184z" fill="#1f1715"/>
+    <path d="M145 182c22-72 81-111 154-105 70 6 114 54 111 128-4 92-82 153-173 137-79-14-116-83-92-160z" fill="#d6a17c"/>
+    <path d="M121 190c41-93 132-134 234-91 49 21 81 58 101 111-22-120-101-181-198-177-83 4-148 62-137 157z" fill="#17110f"/>
+    <path d="M168 410h210c82 34 136 108 151 217l24 176H0l30-170c19-107 64-185 138-223z" fill="#11141a"/>
+    <path d="M215 420l63 112 62-112" fill="#f2f3ef" opacity=".92"/>
+  </g>
+  <g transform="translate(420 470) rotate(-8)">
+    <rect x="0" y="0" width="520" height="300" rx="34" fill="url(#tablet)" stroke="#aaff57" stroke-opacity=".42" stroke-width="2"/>
+    <rect x="34" y="38" width="452" height="224" rx="20" fill="#070a0c"/>
+    <text x="58" y="78" fill="#b6ff5c" font-family="Arial, sans-serif" font-size="22" font-weight="700">MARKET BRIEF</text>
+    <rect x="58" y="106" width="230" height="16" rx="8" fill="#eef1f8" opacity=".72"/>
+    <rect x="58" y="136" width="342" height="12" rx="6" fill="#eef1f8" opacity=".34"/>
+    <rect x="58" y="164" width="278" height="12" rx="6" fill="#eef1f8" opacity=".24"/>
+    <path d="M62 228c55-52 108 28 160-18 48-42 72-92 142-34 39 33 75 12 108-32" fill="none" stroke="#b6ff5c" stroke-width="5" filter="url(#glow)"/>
+  </g>
+  <text x="110" y="720" fill="#fff" opacity=".07" font-family="Arial Black, Arial, sans-serif" font-size="150">RESEARCH</text>
+</svg>

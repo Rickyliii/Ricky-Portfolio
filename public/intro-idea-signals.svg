@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Finance analyst forming ideas from market signals">
+  <defs>
+    <radialGradient id="bg" cx="58%" cy="42%" r="62%">
+      <stop offset="0" stop-color="#a8ff54" stop-opacity=".22"/>
+      <stop offset=".36" stop-color="#111711"/>
+      <stop offset="1" stop-color="#050607"/>
+    </radialGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="8"/></filter>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <g opacity=".18" stroke="#b6ff5c" stroke-width="2" fill="none">
+    <path d="M150 650c190-210 292 95 470-90 140-146 220-320 430-210 154 81 240-12 355-160"/>
+    <path d="M240 254c168 42 235-62 378 24 173 104 274-38 438 34 123 54 223 12 310-82"/>
+  </g>
+  <g filter="url(#soft)" opacity=".45">
+    <circle cx="745" cy="392" r="220" fill="#b6ff5c" opacity=".22"/>
+    <circle cx="1050" cy="250" r="130" fill="#f0c77a" opacity=".12"/>
+  </g>
+  <g transform="translate(900 160)">
+    <path d="M117 206c20-98 103-160 195-151 102 10 169 91 156 194-11 82-67 137-135 155l-1 52H191l-3-60c-62-31-88-99-71-190z" fill="#241a17"/>
+    <path d="M148 200c26-83 94-126 174-118 77 8 128 63 122 145-8 101-100 163-198 140-84-19-125-91-98-167z" fill="#d9a681"/>
+    <path d="M150 196c50-84 130-118 238-72 42 18 71 48 91 90-21-119-95-174-183-176-88-2-153 55-146 158z" fill="#17100e"/>
+    <path d="M190 468h210c88 36 143 124 161 250H30c17-124 75-214 160-250z" fill="#10141a"/>
+    <path d="M244 481l60 100 56-100" fill="#f7f6ed"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-weight="700">
+    <g transform="translate(210 180)">
+      <rect width="290" height="88" rx="20" fill="#0d1115" stroke="#b6ff5c" stroke-opacity=".34"/>
+      <text x="24" y="38" fill="#b6ff5c" font-size="20">SIGNAL CLUSTER</text>
+      <text x="24" y="66" fill="#fff" opacity=".58" font-size="17">momentum / volume / IV</text>
+    </g>
+    <g transform="translate(435 520)">
+      <rect width="340" height="96" rx="22" fill="#0d1115" stroke="#fff" stroke-opacity=".12"/>
+      <text x="24" y="42" fill="#fff" font-size="22">IDEA GENERATION</text>
+      <text x="24" y="72" fill="#b6ff5c" font-size="17">research becomes thesis</text>
+    </g>
+    <g transform="translate(620 275)" filter="url(#glow)">
+      <circle cx="0" cy="0" r="8" fill="#b6ff5c"/>
+      <circle cx="145" cy="74" r="6" fill="#b6ff5c"/>
+      <circle cx="280" cy="-18" r="7" fill="#b6ff5c"/>
+      <path d="M0 0l145 74 135-92" fill="none" stroke="#b6ff5c" stroke-width="3"/>
+    </g>
+  </g>
+  <text x="90" y="790" fill="#fff" opacity=".075" font-family="Arial Black, Arial, sans-serif" font-size="150">IDEA</text>
+</svg>

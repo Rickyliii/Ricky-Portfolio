@@ -1,0 +1,30 @@
+<svg width="1200" height="760" viewBox="0 0 1200 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="760" fill="#081218"/>
+  <rect x="80" y="84" width="1040" height="592" rx="24" fill="#0D1820" stroke="#21313B"/>
+  <rect x="118" y="126" width="964" height="74" rx="16" fill="#0A151B"/>
+  <text x="152" y="172" fill="#EEF4F6" font-family="Arial, sans-serif" font-size="34">Portfolio Masterlist Synchronization</text>
+  <rect x="118" y="230" width="964" height="392" rx="20" fill="#091218" stroke="#192730"/>
+  <path d="M118 314H1082" stroke="#1E2E38"/>
+  <path d="M118 398H1082" stroke="#1E2E38"/>
+  <path d="M118 482H1082" stroke="#1E2E38"/>
+  <path d="M118 566H1082" stroke="#1E2E38"/>
+  <path d="M332 230V622" stroke="#1E2E38"/>
+  <path d="M630 230V622" stroke="#1E2E38"/>
+  <path d="M840 230V622" stroke="#1E2E38"/>
+  <text x="150" y="282" fill="#99AAB2" font-family="Arial, sans-serif" font-size="24">Source</text>
+  <text x="376" y="282" fill="#99AAB2" font-family="Arial, sans-serif" font-size="24">Coverage</text>
+  <text x="666" y="282" fill="#99AAB2" font-family="Arial, sans-serif" font-size="24">Status</text>
+  <text x="882" y="282" fill="#99AAB2" font-family="Arial, sans-serif" font-size="24">Impact</text>
+  <text x="150" y="360" fill="#EEF4F6" font-family="Arial, sans-serif" font-size="28">Workbook 01</text>
+  <text x="376" y="360" fill="#EEF4F6" font-family="Arial, sans-serif" font-size="28">post-investment additions</text>
+  <text x="666" y="360" fill="#86C5D8" font-family="Arial, sans-serif" font-size="28">live sync</text>
+  <text x="882" y="360" fill="#C7AB79" font-family="Arial, sans-serif" font-size="28">monitoring speed</text>
+  <text x="150" y="444" fill="#EEF4F6" font-family="Arial, sans-serif" font-size="28">Workbook 06</text>
+  <text x="376" y="444" fill="#EEF4F6" font-family="Arial, sans-serif" font-size="28">identifier gap checks</text>
+  <text x="666" y="444" fill="#86C5D8" font-family="Arial, sans-serif" font-size="28">validated</text>
+  <text x="882" y="444" fill="#C7AB79" font-family="Arial, sans-serif" font-size="28">data integrity</text>
+  <text x="150" y="528" fill="#EEF4F6" font-family="Arial, sans-serif" font-size="28">Workbook 10</text>
+  <text x="376" y="528" fill="#EEF4F6" font-family="Arial, sans-serif" font-size="28">exit reconciliation</text>
+  <text x="666" y="528" fill="#86C5D8" font-family="Arial, sans-serif" font-size="28">automated</text>
+  <text x="882" y="528" fill="#C7AB79" font-family="Arial, sans-serif" font-size="28">manual work down</text>
+</svg>

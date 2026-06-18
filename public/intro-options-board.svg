@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Options valuation on electronic blackboard">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1">
+      <stop offset="0" stop-color="#030405"/>
+      <stop offset=".55" stop-color="#0b1110"/>
+      <stop offset="1" stop-color="#050608"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect x="120" y="90" width="1050" height="650" rx="38" fill="#07100d" stroke="#b6ff5c" stroke-opacity=".32" stroke-width="2"/>
+  <g opacity=".16" stroke="#fff" stroke-width="1">
+    <path d="M180 90v650M300 90v650M420 90v650M540 90v650M660 90v650M780 90v650M900 90v650M1020 90v650"/>
+    <path d="M120 170h1050M120 250h1050M120 330h1050M120 410h1050M120 490h1050M120 570h1050M120 650h1050"/>
+  </g>
+  <g font-family="Arial, sans-serif" filter="url(#glow)">
+    <text x="180" y="170" fill="#b6ff5c" font-size="34" font-weight="800">OPTION VALUE FRAMEWORK</text>
+    <text x="180" y="250" fill="#fff" opacity=".84" font-size="30">V = intrinsic value + time value</text>
+    <text x="180" y="310" fill="#fff" opacity=".72" font-size="26">Delta  Gamma  Vega  Theta</text>
+    <text x="180" y="372" fill="#b6ff5c" opacity=".88" font-size="26">IV Surface / Payoff / Risk Limits</text>
+    <path d="M185 610c120-210 210 74 320-90 90-134 180-180 310-70 86 73 155 20 230-85" fill="none" stroke="#b6ff5c" stroke-width="5"/>
+    <path d="M185 610h820M185 440v230" stroke="#fff" stroke-opacity=".34" stroke-width="2"/>
+  </g>
+  <g transform="translate(1110 190)">
+    <path d="M112 175c16-82 86-134 164-126 86 9 143 77 132 164-9 69-56 115-114 130v47H174l-3-54c-53-25-74-83-59-161z" fill="#221917"/>
+    <path d="M138 170c22-70 80-106 148-99 65 7 108 53 103 123-7 85-84 137-166 118-72-17-108-77-85-142z" fill="#d7a17c"/>
+    <path d="M138 166c42-71 110-100 202-61 36 15 61 41 77 76-18-101-81-148-156-150-75-1-130 47-123 135z" fill="#160f0d"/>
+    <path d="M181 382h178c75 30 121 105 137 212H46c15-105 64-181 135-212z" fill="#10141a"/>
+    <path d="M226 393l52 86 48-86" fill="#f7f6ed"/>
+    <path d="M78 250l-92 78" stroke="#d7a17c" stroke-width="24" stroke-linecap="round"/>
+    <circle cx="-24" cy="336" r="18" fill="#d7a17c"/>
+  </g>
+  <text x="98" y="825" fill="#fff" opacity=".07" font-family="Arial Black, Arial, sans-serif" font-size="130">SYSTEM</text>
+</svg>

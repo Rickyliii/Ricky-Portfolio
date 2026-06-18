@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Options trading execution desk">
+  <defs>
+    <radialGradient id="bg" cx="63%" cy="37%" r="60%">
+      <stop offset="0" stop-color="#b6ff5c" stop-opacity=".18"/>
+      <stop offset=".42" stop-color="#11130f"/>
+      <stop offset="1" stop-color="#040506"/>
+    </radialGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <g transform="translate(150 140)">
+    <rect x="0" y="0" width="520" height="330" rx="30" fill="#091012" stroke="#fff" stroke-opacity=".13"/>
+    <rect x="42" y="42" width="436" height="68" rx="14" fill="#121820"/>
+    <rect x="42" y="136" width="130" height="140" rx="14" fill="#0d1417"/>
+    <rect x="194" y="136" width="130" height="140" rx="14" fill="#0d1417"/>
+    <rect x="346" y="136" width="132" height="140" rx="14" fill="#0d1417"/>
+    <text x="64" y="84" fill="#b6ff5c" font-family="Arial, sans-serif" font-weight="800" font-size="24">OPTIONS CHAIN</text>
+    <path d="M62 235c55-84 105 36 162-18 60-57 96-100 170-16" fill="none" stroke="#b6ff5c" stroke-width="4" filter="url(#glow)"/>
+  </g>
+  <g transform="translate(700 250)">
+    <rect x="0" y="0" width="430" height="250" rx="26" fill="#080d10" stroke="#b6ff5c" stroke-opacity=".28"/>
+    <text x="34" y="58" fill="#fff" opacity=".8" font-family="Arial, sans-serif" font-size="22" font-weight="700">EXECUTION WINDOW</text>
+    <rect x="34" y="92" width="170" height="46" rx="23" fill="#b6ff5c"/>
+    <text x="78" y="123" fill="#071008" font-family="Arial, sans-serif" font-size="20" font-weight="900">SEND</text>
+    <rect x="34" y="166" width="340" height="16" rx="8" fill="#fff" opacity=".2"/>
+    <rect x="34" y="166" width="245" height="16" rx="8" fill="#b6ff5c" filter="url(#glow)"/>
+  </g>
+  <g transform="translate(1060 145)">
+    <path d="M124 185c18-92 96-150 183-141 96 10 159 86 147 183-10 77-62 129-127 146v54H193l-3-60c-60-29-84-94-66-182z" fill="#211815"/>
+    <path d="M153 181c25-78 89-118 165-111 72 7 120 59 114 137-8 95-94 153-186 131-80-18-119-86-93-157z" fill="#d8a17b"/>
+    <path d="M152 176c47-80 123-112 225-68 40 17 68 45 86 85-20-113-90-164-174-166-83-1-145 53-137 149z" fill="#160f0d"/>
+    <path d="M200 430h198c84 34 136 118 153 238H48c16-118 70-203 152-238z" fill="#10141a"/>
+    <path d="M250 444l58 96 54-96" fill="#f7f6ed"/>
+    <path d="M55 370c68 50 137 50 206 0" fill="none" stroke="#b6ff5c" stroke-opacity=".5" stroke-width="5"/>
+  </g>
+  <text x="90" y="805" fill="#fff" opacity=".07" font-family="Arial Black, Arial, sans-serif" font-size="130">MARKET</text>
+</svg>
